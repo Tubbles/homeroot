@@ -17,3 +17,8 @@
 #sidebar-panel-header {
   display: none !important;
 }
+
+/* TST sidebar context menu: hide "Close Other Tabs" */
+menuitem[id$="menuitem-_context_closeOtherTabs"] {
+  display: none !important;
+}
